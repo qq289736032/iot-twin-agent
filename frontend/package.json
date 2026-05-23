@@ -1,0 +1,17 @@
+{
+  "name": "iot-digital-twin-frontend",
+  "version": "0.1.0",
+  "description": "IoT Digital Twin AI - 3D Visualization Frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.3"
+  }
+}
